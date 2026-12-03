@@ -1,13 +1,12 @@
 Ofertas de empleo
 =================
 
-24 de noviembre de 2026
+Hoy
 
 ### CONVOCATORIA PARA INGRESO COMO PERSONAL LABORAL TEMPORAL EN LA EMBAJADA DE ESPAÑA EN LA HAYA CON LA CATEGORÍA DE SECRETARIO/A​​
 
 * ​23-11-2026 [![]()Bases de la convocatoria](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/20261123_bases_convocatoria_secretario_temporal.pdf)
-
-+ [![]()Anexo\_III\_Formulario\_M-1T.docx](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/Anexo_III_Formulario_Solicitud_Participacion_CONVOCATORIA_M-1T.docx)
+* 03-12​-2026 [![]()Relación provisional ​de candidatos admitidos y excluidos](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/20261203_relacion_provisional_admitidos_excluidos.pdf)
 
 CONVOCATORIA PARA INGRESO COMO PERSONAL LABORAL FIJO EN LA EMBAJADA DE ESPAÑA EN LOS PAÍSES BAJOS CON LA CATEGORIA DE MAYORDOMO
 
