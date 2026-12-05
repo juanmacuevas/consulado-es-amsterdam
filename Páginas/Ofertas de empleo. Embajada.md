@@ -1,7 +1,7 @@
 Ofertas de empleo
 =================
 
-Hoy
+jueves, 3 de diciembre de 2026
 
 ### CONVOCATORIA PARA INGRESO COMO PERSONAL LABORAL TEMPORAL EN LA EMBAJADA DE ESPAÑA EN LA HAYA CON LA CATEGORÍA DE SECRETARIO/A​​
 
