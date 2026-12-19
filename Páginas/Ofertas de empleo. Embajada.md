@@ -7,7 +7,8 @@ Ofertas de empleo
 
 * ​23-11-2026 [![]()Bases de la convocatoria](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/20261123_bases_convocatoria_secretario_temporal.pdf)
 * 03-12​-2026 [![]()Relación provisional ​de candidatos admitidos y excluidos](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/20261203_relacion_provisional_admitidos_excluidos.pdf)
-* 11-12-2026 [![]()RELACIÓN DEFINTIVA DE CANDIDATOS ADMITIDOS Y EXCLUIDOS.pdf](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/RELACI%C3%93N%20DEFINTIVA%20DE%20CANDIDATOS%20ADMITIDOS%20Y%20EXCLUIDOS.pdf)​11-12-2026 ​
+* 11-12-2026 [![]()Relació​n definitiva de candidatos admitidos y excluidos](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/RELACI%C3%93N%20DEFINTIVA%20DE%20CANDIDATOS%20ADMITIDOS%20Y%20EXCLUIDOS.pdf)
+* 18-12-2026 [![]()Resultados parciales de las pruebas selectivas](https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Documents/Resultados%20parciales%20plaza%20termporal%20de%20secretaria.pdf)​
 
 CONVOCATORIA PARA INGRESO COMO PERSONAL LABORAL FIJO EN LA EMBAJADA DE ESPAÑA EN LOS PAÍSES BAJOS CON LA CATEGORIA DE MAYORDOMO
 
