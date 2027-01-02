@@ -57059,3 +57059,221 @@
 2026-12-31 01:58:51,453 - INFO - Found 2 'main' elements
 2026-12-31 01:58:51,456 - INFO - Saved: Servicios Consulares/Certificados/Certificado de ley.md
 2026-12-31 01:58:51,456 - INFO - === Web scraper completed ===
+2027-01-02 02:06:18,646 - INFO - === Starting web scraper ===
+2027-01-02 02:06:18,647 - INFO - Testing with first page: Consul
+2027-01-02 02:06:18,647 - INFO - Processing: Páginas/Consul
+2027-01-02 02:06:23,066 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/Consul.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:06:25,417 - INFO - Success: 40026 bytes received
+2027-01-02 02:06:25,432 - INFO - Found 1 'main' elements
+2027-01-02 02:06:25,468 - INFO - Saved: Páginas/Consul.md
+2027-01-02 02:06:25,469 - INFO - Processing page 2/29
+2027-01-02 02:06:25,469 - INFO - Processing: Páginas/Consulado
+2027-01-02 02:06:30,331 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/Consulado.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.3381.1674 Mobile Safari/537.36
+2027-01-02 02:06:32,178 - INFO - Success: 43665 bytes received
+2027-01-02 02:06:32,191 - INFO - Found 1 'main' elements
+2027-01-02 02:06:32,196 - INFO - Saved: Páginas/Consulado.md
+2027-01-02 02:06:32,196 - INFO - Processing page 3/29
+2027-01-02 02:06:32,196 - INFO - Processing: Páginas/Demarcación
+2027-01-02 02:06:36,637 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/Demarcaci%c3%b3n.aspx with User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+2027-01-02 02:06:38,620 - INFO - Success: 43559 bytes received
+2027-01-02 02:06:38,634 - INFO - Found 1 'main' elements
+2027-01-02 02:06:38,642 - INFO - Saved: Páginas/Demarcación.md
+2027-01-02 02:06:38,642 - INFO - Processing page 4/29
+2027-01-02 02:06:38,642 - INFO - Processing: Páginas/Horario, localización y contacto
+2027-01-02 02:06:43,666 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/Horario,-localizaci%c3%b3n-y-contacto.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:06:43,669 - WARNING - Request error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Retrying in 8.2s
+2027-01-02 02:06:56,672 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/Horario,-localizaci%c3%b3n-y-contacto.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+2027-01-02 02:06:56,876 - INFO - Success: 45329 bytes received
+2027-01-02 02:06:56,908 - INFO - Found 1 'main' elements
+2027-01-02 02:06:56,919 - INFO - Saved: Páginas/Horario, localización y contacto.md
+2027-01-02 02:06:56,919 - INFO - Processing page 5/29
+2027-01-02 02:06:56,919 - INFO - Processing: Páginas/Ofertas de empleo
+2027-01-02 02:07:01,636 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/Ofertas-de-empleo.aspx with User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2027-01-02 02:07:03,396 - INFO - Success: 43228 bytes received
+2027-01-02 02:07:03,409 - INFO - Found 1 'main' elements
+2027-01-02 02:07:03,416 - INFO - Saved: Páginas/Ofertas de empleo.md
+2027-01-02 02:07:03,416 - INFO - Processing page 6/29
+2027-01-02 02:07:03,416 - INFO - Processing: Páginas/Tasas consulares 2023
+2027-01-02 02:07:07,466 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/TASAS-CONSULARES-2023.aspx with User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
+2027-01-02 02:07:07,952 - ERROR - Page not found: https://www.exteriores.gob.es/Consulados/amsterdam/es/Consulado/Paginas/TASAS-CONSULARES-2023.aspx
+2027-01-02 02:07:07,952 - INFO - Processing page 7/29
+2027-01-02 02:07:07,952 - INFO - Processing: Páginas/Establecerse
+2027-01-02 02:07:12,879 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Establecerse.aspx with User-Agent: Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+2027-01-02 02:07:14,709 - INFO - Success: 41870 bytes received
+2027-01-02 02:07:14,721 - INFO - Found 1 'main' elements
+2027-01-02 02:07:14,726 - INFO - Saved: Páginas/Establecerse.md
+2027-01-02 02:07:14,726 - INFO - Processing page 8/29
+2027-01-02 02:07:14,726 - INFO - Processing: Páginas/Trabajar
+2027-01-02 02:07:18,902 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Trabajar.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:07:20,483 - INFO - Success: 41222 bytes received
+2027-01-02 02:07:20,495 - INFO - Found 1 'main' elements
+2027-01-02 02:07:20,499 - INFO - Saved: Páginas/Trabajar.md
+2027-01-02 02:07:20,499 - INFO - Processing page 9/29
+2027-01-02 02:07:20,499 - INFO - Processing: Páginas/Educación y sanidad
+2027-01-02 02:07:25,063 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Educaci%c3%b3n-y-sanidad.aspx with User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2027-01-02 02:07:27,166 - INFO - Success: 42967 bytes received
+2027-01-02 02:07:27,178 - INFO - Found 1 'main' elements
+2027-01-02 02:07:27,183 - INFO - Saved: Páginas/Educación y sanidad.md
+2027-01-02 02:07:27,183 - INFO - Processing page 10/29
+2027-01-02 02:07:27,183 - INFO - Processing: Páginas/Enlaces de interés
+2027-01-02 02:07:32,211 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Enlaces-de-inter%c3%a9s.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2628.1005 Mobile Safari/537.36
+2027-01-02 02:07:32,217 - WARNING - Request error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Retrying in 5.0s
+2027-01-02 02:07:40,841 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Enlaces-de-inter%c3%a9s.aspx with User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+2027-01-02 02:07:42,625 - INFO - Success: 42139 bytes received
+2027-01-02 02:07:42,637 - INFO - Found 1 'main' elements
+2027-01-02 02:07:42,642 - INFO - Saved: Páginas/Enlaces de interés.md
+2027-01-02 02:07:42,642 - INFO - Processing page 11/29
+2027-01-02 02:07:42,642 - INFO - Processing: Páginas/Seguridad y otros aspectos
+2027-01-02 02:07:46,257 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Seguridad-y-otros-aspectos.aspx with User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+2027-01-02 02:07:47,914 - INFO - Success: 42283 bytes received
+2027-01-02 02:07:47,926 - INFO - Found 1 'main' elements
+2027-01-02 02:07:47,931 - INFO - Saved: Páginas/Seguridad y otros aspectos.md
+2027-01-02 02:07:47,931 - INFO - Processing page 12/29
+2027-01-02 02:07:47,931 - INFO - Processing: Páginas/Consejode Residentes-Españoles
+2027-01-02 02:07:52,283 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Consejo-de-Residentes-Espa%c3%b1oles.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:07:54,086 - INFO - Success: 41185 bytes received
+2027-01-02 02:07:54,098 - INFO - Found 1 'main' elements
+2027-01-02 02:07:54,104 - INFO - Saved: Páginas/Consejode Residentes-Españoles.md
+2027-01-02 02:07:54,104 - INFO - Processing page 13/29
+2027-01-02 02:07:54,104 - INFO - Processing: Páginas/Documentación y trámites
+2027-01-02 02:07:58,783 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Documentaci%c3%b3n-y-tr%c3%a1mites.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:08:00,527 - INFO - Success: 40694 bytes received
+2027-01-02 02:08:00,540 - INFO - Found 1 'main' elements
+2027-01-02 02:08:00,546 - INFO - Saved: Páginas/Documentación y trámites.md
+2027-01-02 02:08:00,546 - INFO - Processing page 14/29
+2027-01-02 02:08:00,546 - INFO - Processing: Páginas/Conoce Espana
+2027-01-02 02:08:05,311 - INFO - Requesting https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Conoce-Espana.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:08:07,837 - INFO - Success: 50809 bytes received
+2027-01-02 02:08:07,852 - INFO - Found 1 'main' elements
+2027-01-02 02:08:07,858 - INFO - Saved: Páginas/Conoce Espana.md
+2027-01-02 02:08:07,858 - INFO - Processing page 15/29
+2027-01-02 02:08:07,858 - INFO - Processing: Páginas/Recomendaciones de viaje
+2027-01-02 02:08:12,754 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ViajarA/Paginas/Recomendaciones-de-viaje.aspx with User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0
+2027-01-02 02:08:15,555 - INFO - Success: 87680 bytes received
+2027-01-02 02:08:15,584 - INFO - Found 1 'main' elements
+2027-01-02 02:08:15,589 - INFO - Found 1 'travel' elements
+2027-01-02 02:08:15,591 - INFO - Found 1 'accordion' elements
+2027-01-02 02:08:15,628 - INFO - Saved: Páginas/Recomendaciones de viaje.md
+2027-01-02 02:08:15,628 - INFO - Processing page 16/29
+2027-01-02 02:08:15,628 - INFO - Processing: Páginas/Noticias
+2027-01-02 02:08:20,342 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/Comunicacion/Noticias/Paginas/index.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:08:23,168 - INFO - Success: 52013 bytes received
+2027-01-02 02:08:23,183 - INFO - Found 1 'main' elements
+2027-01-02 02:08:23,185 - INFO - Found 1 'news' elements
+2027-01-02 02:08:23,194 - INFO - Saved: Páginas/Noticias.md
+2027-01-02 02:08:23,194 - INFO - Processing page 17/29
+2027-01-02 02:08:23,194 - INFO - Processing: Páginas/Embajador-a
+2027-01-02 02:08:28,028 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Paginas/Embajador.aspx with User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+2027-01-02 02:08:30,074 - INFO - Success: 42077 bytes received
+2027-01-02 02:08:30,086 - INFO - Found 1 'main' elements
+2027-01-02 02:08:30,091 - INFO - Saved: Páginas/Embajador-a.md
+2027-01-02 02:08:30,091 - INFO - Processing page 18/29
+2027-01-02 02:08:30,091 - INFO - Processing: Páginas/Contacto. Embajada
+2027-01-02 02:08:34,697 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Paginas/Contacto.aspx with User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/28.0 Chrome/130.0.0.0 Mobile Safari/537.36
+2027-01-02 02:08:36,930 - INFO - Success: 48263 bytes received
+2027-01-02 02:08:36,945 - INFO - Found 1 'main' elements
+2027-01-02 02:08:36,949 - INFO - Found 1 'accordion' elements
+2027-01-02 02:08:36,967 - INFO - Saved: Páginas/Contacto. Embajada.md
+2027-01-02 02:08:36,967 - INFO - Processing page 19/29
+2027-01-02 02:08:36,967 - INFO - Processing: Páginas/Embajada
+2027-01-02 02:08:41,405 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Paginas/Embajada.aspx with User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
+2027-01-02 02:08:43,362 - INFO - Success: 47401 bytes received
+2027-01-02 02:08:43,376 - INFO - Found 1 'main' elements
+2027-01-02 02:08:43,386 - INFO - Saved: Páginas/Embajada.md
+2027-01-02 02:08:43,386 - INFO - Processing page 20/29
+2027-01-02 02:08:43,386 - INFO - Processing: Páginas/Consulados
+2027-01-02 02:08:47,909 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Paginas/Consulados.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:08:49,839 - INFO - Success: 44868 bytes received
+2027-01-02 02:08:49,852 - INFO - Found 2 'main' elements
+2027-01-02 02:08:49,859 - INFO - Saved: Páginas/Consulados.md
+2027-01-02 02:08:49,859 - INFO - Processing page 21/29
+2027-01-02 02:08:49,859 - INFO - Processing: Páginas/Horario, localización y contacto. Embajada
+2027-01-02 02:08:53,840 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Paginas/Horario,-localizaci%c3%b3n-y-contacto.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.1847.1578 Mobile Safari/537.36
+2027-01-02 02:08:55,723 - INFO - Success: 48061 bytes received
+2027-01-02 02:08:55,739 - INFO - Found 1 'main' elements
+2027-01-02 02:08:55,750 - INFO - Saved: Páginas/Horario, localización y contacto. Embajada.md
+2027-01-02 02:08:55,750 - INFO - Processing page 22/29
+2027-01-02 02:08:55,750 - INFO - Processing: Páginas/Ofertas de empleo. Embajada
+2027-01-02 02:09:00,146 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/Embajada/Paginas/Ofertas-de-empleo.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:09:02,025 - INFO - Success: 43884 bytes received
+2027-01-02 02:09:02,038 - INFO - Found 1 'main' elements
+2027-01-02 02:09:02,044 - INFO - Saved: Páginas/Ofertas de empleo. Embajada.md
+2027-01-02 02:09:02,044 - INFO - Processing page 23/29
+2027-01-02 02:09:02,044 - INFO - Processing: Páginas/Documentación y trámites. Embajada
+2027-01-02 02:09:05,839 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/ViajarA/Paginas/Documentaci%c3%b3n-y-tr%c3%a1mites.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+2027-01-02 02:09:06,370 - ERROR - Page not found: https://www.exteriores.gob.es/Embajadas/lahaya/es/ViajarA/Paginas/Documentaci%c3%b3n-y-tr%c3%a1mites.aspx
+2027-01-02 02:09:06,370 - INFO - Processing page 24/29
+2027-01-02 02:09:06,370 - INFO - Processing: Páginas/Establecerse. Embajada
+2027-01-02 02:09:10,345 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/ViajarA/Paginas/Establecerse.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+2027-01-02 02:09:12,377 - INFO - Success: 53370 bytes received
+2027-01-02 02:09:12,392 - INFO - Found 1 'main' elements
+2027-01-02 02:09:12,401 - INFO - Saved: Páginas/Establecerse. Embajada.md
+2027-01-02 02:09:12,401 - INFO - Processing page 25/29
+2027-01-02 02:09:12,401 - INFO - Processing: Páginas/Educación y sanidad. Embajada
+2027-01-02 02:09:17,071 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/ViajarA/Paginas/Educaci%c3%b3n-y-Sanidad.aspx with User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+2027-01-02 02:09:18,667 - INFO - Success: 42347 bytes received
+2027-01-02 02:09:18,679 - INFO - Found 1 'main' elements
+2027-01-02 02:09:18,683 - INFO - Saved: Páginas/Educación y sanidad. Embajada.md
+2027-01-02 02:09:18,683 - INFO - Processing page 26/29
+2027-01-02 02:09:18,683 - INFO - Processing: Páginas/Trabajar. Embajada
+2027-01-02 02:09:22,610 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/ViajarA/Paginas/Trabajar.aspx with User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:137.0) Gecko/20100101 Firefox/137.0
+2027-01-02 02:09:24,288 - INFO - Success: 41528 bytes received
+2027-01-02 02:09:24,300 - INFO - Found 1 'main' elements
+2027-01-02 02:09:24,305 - INFO - Saved: Páginas/Trabajar. Embajada.md
+2027-01-02 02:09:24,305 - INFO - Processing page 27/29
+2027-01-02 02:09:24,305 - INFO - Processing: Páginas/Enlaces de interés. Embajada
+2027-01-02 02:09:28,188 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/ViajarA/Paginas/Enlaces-de-inter%c3%a9s.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+2027-01-02 02:09:30,150 - INFO - Success: 46275 bytes received
+2027-01-02 02:09:30,171 - INFO - Found 1 'main' elements
+2027-01-02 02:09:30,178 - INFO - Saved: Páginas/Enlaces de interés. Embajada.md
+2027-01-02 02:09:30,178 - INFO - Processing page 28/29
+2027-01-02 02:09:30,178 - INFO - Processing: Páginas/Recomendaciones de viaje. Embajada
+2027-01-02 02:09:34,655 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/ViajarA/Paginas/Recomendaciones-de-viaje.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:09:36,750 - INFO - Success: 87594 bytes received
+2027-01-02 02:09:36,780 - INFO - Found 1 'main' elements
+2027-01-02 02:09:36,784 - INFO - Found 1 'travel' elements
+2027-01-02 02:09:36,787 - INFO - Found 1 'accordion' elements
+2027-01-02 02:09:36,822 - INFO - Saved: Páginas/Recomendaciones de viaje. Embajada.md
+2027-01-02 02:09:36,823 - INFO - Processing page 29/29
+2027-01-02 02:09:36,823 - INFO - Processing: Páginas/Noticias. Embajada
+2027-01-02 02:09:41,028 - INFO - Requesting https://www.exteriores.gob.es/Embajadas/lahaya/es/Comunicacion/Noticias/Paginas/index.aspx with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+2027-01-02 02:09:43,399 - INFO - Success: 56785 bytes received
+2027-01-02 02:09:43,414 - INFO - Found 1 'main' elements
+2027-01-02 02:09:43,416 - INFO - Found 1 'news' elements
+2027-01-02 02:09:43,426 - INFO - Saved: Páginas/Noticias. Embajada.md
+2027-01-02 02:09:48,086 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ServiciosConsulares/Paginas/index.aspx with User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2027-01-02 02:09:50,123 - INFO - Success: 84029 bytes received
+2027-01-02 02:09:50,139 - INFO - Found 86 service pages
+2027-01-02 02:09:50,139 - INFO - Processing service page 1/5
+2027-01-02 02:09:50,139 - INFO - Processing: Servicios Consulares/Certificados/Certificado de antecedentes penales
+2027-01-02 02:09:55,152 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ServiciosConsulares/Paginas/index.aspx?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20antecedentes%20penales with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/363.0.743255906 Mobile/15E148 Safari/604.1
+2027-01-02 02:09:55,169 - WARNING - Request error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Retrying in 8.7s
+2027-01-02 02:10:07,985 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ServiciosConsulares/Paginas/index.aspx?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20antecedentes%20penales with User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2027-01-02 02:10:10,235 - INFO - Success: 93684 bytes received
+2027-01-02 02:10:10,253 - INFO - Found 2 'main' elements
+2027-01-02 02:10:10,261 - INFO - Saved: Servicios Consulares/Certificados/Certificado de antecedentes penales.md
+2027-01-02 02:10:10,261 - INFO - Processing service page 2/5
+2027-01-02 02:10:10,261 - INFO - Processing: Servicios Consulares/Certificados/Certificado de baja consular
+2027-01-02 02:10:14,377 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ServiciosConsulares/Paginas/index.aspx?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20antecedentes%20penales?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20baja%20consular with User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2027-01-02 02:10:16,784 - INFO - Success: 84412 bytes received
+2027-01-02 02:10:16,800 - INFO - Found 2 'main' elements
+2027-01-02 02:10:16,804 - INFO - Saved: Servicios Consulares/Certificados/Certificado de baja consular.md
+2027-01-02 02:10:16,804 - INFO - Processing service page 3/5
+2027-01-02 02:10:16,804 - INFO - Processing: Servicios Consulares/Certificados/Certificado de capacidad matrimonial
+2027-01-02 02:10:20,902 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ServiciosConsulares/Paginas/index.aspx?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20antecedentes%20penales?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20baja%20consular?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20capacidad%20matrimonial with User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+2027-01-02 02:10:23,470 - INFO - Success: 84618 bytes received
+2027-01-02 02:10:23,486 - INFO - Found 2 'main' elements
+2027-01-02 02:10:23,491 - INFO - Saved: Servicios Consulares/Certificados/Certificado de capacidad matrimonial.md
+2027-01-02 02:10:23,491 - INFO - Processing service page 4/5
+2027-01-02 02:10:23,491 - INFO - Processing: Servicios Consulares/Certificados/Certificado de defunción
+2027-01-02 02:10:28,132 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ServiciosConsulares/Paginas/index.aspx?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20antecedentes%20penales?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20baja%20consular?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20capacidad%20matrimonial?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20defunci%C3%B3n with User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+2027-01-02 02:10:30,397 - INFO - Success: 84810 bytes received
+2027-01-02 02:10:30,413 - INFO - Found 2 'main' elements
+2027-01-02 02:10:30,417 - INFO - Saved: Servicios Consulares/Certificados/Certificado de defunción.md
+2027-01-02 02:10:30,417 - INFO - Processing service page 5/5
+2027-01-02 02:10:30,417 - INFO - Processing: Servicios Consulares/Certificados/Certificado de ley
+2027-01-02 02:10:35,108 - INFO - Requesting https://www.exteriores.gob.es/Consulados/amsterdam/es/ServiciosConsulares/Paginas/index.aspx?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20antecedentes%20penales?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20baja%20consular?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20capacidad%20matrimonial?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20defunci%C3%B3n?scco=Pa%C3%ADses+Bajos&scd=9&scca=Certificados&scs=Certificado%20de%20ley with User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.8650.1649 Mobile Safari/537.36
+2027-01-02 02:10:37,139 - INFO - Success: 84980 bytes received
+2027-01-02 02:10:37,155 - INFO - Found 2 'main' elements
+2027-01-02 02:10:37,159 - INFO - Saved: Servicios Consulares/Certificados/Certificado de ley.md
+2027-01-02 02:10:37,159 - INFO - === Web scraper completed ===
